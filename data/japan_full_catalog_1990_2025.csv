@@ -19190,8 +19190,8 @@ time,latitude,longitude,depth,magnitude,place,id
 2026-10-21 01:04:29.196,35.7245,139.9836,90.274,4.5,"2 km N of Honchō, Japan",us6000u3rn
 2026-10-21 14:40:50.748,42.573,142.6247,94.112,4.7,"33 km NE of Shizunai-furukawachō, Japan",us6000u3uc
 2026-10-23 16:07:51.754,40.4159,142.572,38.138,5.1,"72 km ENE of Noda, Japan",us6000u4e2
-2026-10-24 02:09:00.000,28.0,139.9,473.0,7.0,"Bonin Islands, Japan region",pt26297050
 2026-10-24 02:09:00.000,28.0,139.9,473.0,7.0,"Bonin Islands, Japan region",pt26298050
+2026-10-24 02:09:00.000,28.0,139.9,473.0,7.0,"Bonin Islands, Japan region",pt26297050
 2026-10-24 23:59:36.599,31.8226,131.873,10.0,5.3,"44 km ESE of Miyazaki, Japan",us6000u4qq
 2026-10-25 02:09:23.818,27.7953,139.6184,492.376,6.5,"Bonin Islands, Japan region",us6000u4r9
 2026-10-25 02:36:32.787,27.6872,139.7389,498.883,4.8,"Bonin Islands, Japan region",us6000u4rr
@@ -19246,3 +19246,5 @@ time,latitude,longitude,depth,magnitude,place,id
 2026-12-11 12:58:22.665,41.6642,141.998,88.951,5.0,"77 km ENE of Mutsu, Japan",us7000u5ld
 2026-12-11 15:53:29.259,37.2411,142.1856,29.626,5.0,"104 km E of Tomioka, Japan",us7000u5ly
 2026-12-13 16:53:55.190,39.4607,141.7133,66.052,4.7,"19 km WNW of Ōtsuchi, Japan",us7000u611
+2026-12-14 07:01:52.067,28.3407,128.0916,142.702,4.5,"98 km NW of Amagi, Japan",us7000u63h
+2026-12-14 08:56:37.070,33.2576,140.8369,52.915,4.8,"211 km SSE of Tateyama, Japan",us7000u63r
