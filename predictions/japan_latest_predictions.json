@@ -1,6 +1,6 @@
 [
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 6.0,
     "magnitude_label": "MAJOR (M >= 6.0)",
@@ -65,7 +65,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 4.5,
     "magnitude_label": "MODERATE (M >= 4.5)",
@@ -130,7 +130,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 5.0,
     "magnitude_label": "STRONG (M >= 5.0)",
@@ -164,6 +164,20 @@
         "confidence_note": ""
       },
       {
+        "zone": "Izu-Bonin Arc",
+        "centroid_lat": 27.969,
+        "centroid_lon": 139.897,
+        "radius_km": 30.0,
+        "centroid_depth_km": 477.1,
+        "depth_range_km": 10.0,
+        "event_count": 3,
+        "is_hotspot": true,
+        "max_magnitude": 7.0,
+        "mean_magnitude": 6.17,
+        "last_event_time": "2026-10-25 02:28:02.343000",
+        "confidence_note": ""
+      },
+      {
         "zone": "Japan Trench (Tohoku)",
         "centroid_lat": 38.453,
         "centroid_lon": 142.018,
@@ -176,26 +190,12 @@
         "mean_magnitude": 4.65,
         "last_event_time": "2026-12-11 07:40:24.492000",
         "confidence_note": ""
-      },
-      {
-        "zone": "Izu-Bonin Arc",
-        "centroid_lat": 28.0,
-        "centroid_lon": 139.9,
-        "radius_km": 30.0,
-        "centroid_depth_km": 473.0,
-        "depth_range_km": 10.0,
-        "event_count": 2,
-        "is_hotspot": true,
-        "max_magnitude": 7.0,
-        "mean_magnitude": 7.0,
-        "last_event_time": "2026-10-24 02:09:00",
-        "confidence_note": ""
       }
     ],
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 5.0,
     "magnitude_label": "STRONG (M >= 5.0)",
@@ -260,7 +260,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 5.5,
     "magnitude_label": "STRONG+ (M >= 5.5)",
@@ -325,7 +325,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 5.0,
     "magnitude_label": "STRONG (M >= 5.0)",
@@ -390,7 +390,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 6.5,
     "magnitude_label": "MAJOR+ (M >= 6.5)",
@@ -424,6 +424,20 @@
         "confidence_note": ""
       },
       {
+        "zone": "Izu-Bonin Arc",
+        "centroid_lat": 27.969,
+        "centroid_lon": 139.897,
+        "radius_km": 30.0,
+        "centroid_depth_km": 477.1,
+        "depth_range_km": 10.0,
+        "event_count": 3,
+        "is_hotspot": true,
+        "max_magnitude": 7.0,
+        "mean_magnitude": 6.17,
+        "last_event_time": "2026-10-25 02:28:02.343000",
+        "confidence_note": ""
+      },
+      {
         "zone": "Japan Trench (Tohoku)",
         "centroid_lat": 38.453,
         "centroid_lon": 142.018,
@@ -436,26 +450,12 @@
         "mean_magnitude": 4.65,
         "last_event_time": "2026-12-11 07:40:24.492000",
         "confidence_note": ""
-      },
-      {
-        "zone": "Izu-Bonin Arc",
-        "centroid_lat": 28.0,
-        "centroid_lon": 139.9,
-        "radius_km": 30.0,
-        "centroid_depth_km": 473.0,
-        "depth_range_km": 10.0,
-        "event_count": 2,
-        "is_hotspot": true,
-        "max_magnitude": 7.0,
-        "mean_magnitude": 7.0,
-        "last_event_time": "2026-10-24 02:09:00",
-        "confidence_note": ""
       }
     ],
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 4.5,
     "magnitude_label": "MODERATE (M >= 4.5)",
@@ -489,6 +489,20 @@
         "confidence_note": ""
       },
       {
+        "zone": "Izu-Bonin Arc",
+        "centroid_lat": 27.969,
+        "centroid_lon": 139.897,
+        "radius_km": 30.0,
+        "centroid_depth_km": 477.1,
+        "depth_range_km": 10.0,
+        "event_count": 3,
+        "is_hotspot": true,
+        "max_magnitude": 7.0,
+        "mean_magnitude": 6.17,
+        "last_event_time": "2026-10-25 02:28:02.343000",
+        "confidence_note": ""
+      },
+      {
         "zone": "Japan Trench (Tohoku)",
         "centroid_lat": 38.453,
         "centroid_lon": 142.018,
@@ -501,26 +515,12 @@
         "mean_magnitude": 4.65,
         "last_event_time": "2026-12-11 07:40:24.492000",
         "confidence_note": ""
-      },
-      {
-        "zone": "Izu-Bonin Arc",
-        "centroid_lat": 28.0,
-        "centroid_lon": 139.9,
-        "radius_km": 30.0,
-        "centroid_depth_km": 473.0,
-        "depth_range_km": 10.0,
-        "event_count": 2,
-        "is_hotspot": true,
-        "max_magnitude": 7.0,
-        "mean_magnitude": 7.0,
-        "last_event_time": "2026-10-24 02:09:00",
-        "confidence_note": ""
       }
     ],
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 5.5,
     "magnitude_label": "STRONG+ (M >= 5.5)",
@@ -585,7 +585,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 5.5,
     "magnitude_label": "STRONG+ (M >= 5.5)",
@@ -650,7 +650,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 5.5,
     "magnitude_label": "STRONG+ (M >= 5.5)",
@@ -684,6 +684,20 @@
         "confidence_note": ""
       },
       {
+        "zone": "Izu-Bonin Arc",
+        "centroid_lat": 27.969,
+        "centroid_lon": 139.897,
+        "radius_km": 30.0,
+        "centroid_depth_km": 477.1,
+        "depth_range_km": 10.0,
+        "event_count": 3,
+        "is_hotspot": true,
+        "max_magnitude": 7.0,
+        "mean_magnitude": 6.17,
+        "last_event_time": "2026-10-25 02:28:02.343000",
+        "confidence_note": ""
+      },
+      {
         "zone": "Japan Trench (Tohoku)",
         "centroid_lat": 38.453,
         "centroid_lon": 142.018,
@@ -696,26 +710,12 @@
         "mean_magnitude": 4.65,
         "last_event_time": "2026-12-11 07:40:24.492000",
         "confidence_note": ""
-      },
-      {
-        "zone": "Izu-Bonin Arc",
-        "centroid_lat": 28.0,
-        "centroid_lon": 139.9,
-        "radius_km": 30.0,
-        "centroid_depth_km": 473.0,
-        "depth_range_km": 10.0,
-        "event_count": 2,
-        "is_hotspot": true,
-        "max_magnitude": 7.0,
-        "mean_magnitude": 7.0,
-        "last_event_time": "2026-10-24 02:09:00",
-        "confidence_note": ""
       }
     ],
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 6.5,
     "magnitude_label": "MAJOR+ (M >= 6.5)",
@@ -780,7 +780,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 6.0,
     "magnitude_label": "MAJOR (M >= 6.0)",
@@ -814,6 +814,20 @@
         "confidence_note": ""
       },
       {
+        "zone": "Izu-Bonin Arc",
+        "centroid_lat": 27.969,
+        "centroid_lon": 139.897,
+        "radius_km": 30.0,
+        "centroid_depth_km": 477.1,
+        "depth_range_km": 10.0,
+        "event_count": 3,
+        "is_hotspot": true,
+        "max_magnitude": 7.0,
+        "mean_magnitude": 6.17,
+        "last_event_time": "2026-10-25 02:28:02.343000",
+        "confidence_note": ""
+      },
+      {
         "zone": "Japan Trench (Tohoku)",
         "centroid_lat": 38.453,
         "centroid_lon": 142.018,
@@ -826,26 +840,12 @@
         "mean_magnitude": 4.65,
         "last_event_time": "2026-12-11 07:40:24.492000",
         "confidence_note": ""
-      },
-      {
-        "zone": "Izu-Bonin Arc",
-        "centroid_lat": 28.0,
-        "centroid_lon": 139.9,
-        "radius_km": 30.0,
-        "centroid_depth_km": 473.0,
-        "depth_range_km": 10.0,
-        "event_count": 2,
-        "is_hotspot": true,
-        "max_magnitude": 7.0,
-        "mean_magnitude": 7.0,
-        "last_event_time": "2026-10-24 02:09:00",
-        "confidence_note": ""
       }
     ],
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 6.0,
     "magnitude_label": "MAJOR (M >= 6.0)",
@@ -910,7 +910,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 7.0,
     "magnitude_label": "GREAT (M >= 7.0)",
@@ -975,7 +975,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 7.0,
     "magnitude_label": "GREAT (M >= 7.0)",
@@ -1009,6 +1009,20 @@
         "confidence_note": ""
       },
       {
+        "zone": "Izu-Bonin Arc",
+        "centroid_lat": 27.969,
+        "centroid_lon": 139.897,
+        "radius_km": 30.0,
+        "centroid_depth_km": 477.1,
+        "depth_range_km": 10.0,
+        "event_count": 3,
+        "is_hotspot": true,
+        "max_magnitude": 7.0,
+        "mean_magnitude": 6.17,
+        "last_event_time": "2026-10-25 02:28:02.343000",
+        "confidence_note": ""
+      },
+      {
         "zone": "Japan Trench (Tohoku)",
         "centroid_lat": 38.453,
         "centroid_lon": 142.018,
@@ -1021,26 +1035,12 @@
         "mean_magnitude": 4.65,
         "last_event_time": "2026-12-11 07:40:24.492000",
         "confidence_note": ""
-      },
-      {
-        "zone": "Izu-Bonin Arc",
-        "centroid_lat": 28.0,
-        "centroid_lon": 139.9,
-        "radius_km": 30.0,
-        "centroid_depth_km": 473.0,
-        "depth_range_km": 10.0,
-        "event_count": 2,
-        "is_hotspot": true,
-        "max_magnitude": 7.0,
-        "mean_magnitude": 7.0,
-        "last_event_time": "2026-10-24 02:09:00",
-        "confidence_note": ""
       }
     ],
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 6.0,
     "magnitude_label": "MAJOR (M >= 6.0)",
@@ -1105,7 +1105,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 7.0,
     "magnitude_label": "GREAT (M >= 7.0)",
@@ -1170,7 +1170,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 6.5,
     "magnitude_label": "MAJOR+ (M >= 6.5)",
@@ -1235,7 +1235,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 7.0,
     "magnitude_label": "GREAT (M >= 7.0)",
@@ -1300,7 +1300,7 @@
     "disclaimer": "Probabilistic estimate only. Coordinates indicate the centroid of recent seismic clustering, not a precise epicenter. Radius and depth reflect spatial uncertainty, both tighter where recent activity is well-clustered and wider where it is not. Not for operational early-warning use."
   },
   {
-    "generated_at": "2026-12-23 09:41 UTC",
+    "generated_at": "2026-12-23 12:59 UTC",
     "model_update_count": 75,
     "magnitude_threshold": 6.5,
     "magnitude_label": "MAJOR+ (M >= 6.5)",
